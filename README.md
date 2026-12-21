@@ -22,7 +22,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 - [Isaac Sim](https://github.com/isaac-sim/IsaacSim) - Robotics simulator built on NVIDIA Omniverse, with physics, sensor simulation and warehouse scenes for testing mobile robots and manipulators.
 - [RAWSim-O](https://github.com/merschformann/RAWSim-O) - Agent-based discrete-event simulation framework for Robotic Mobile Fulfillment Systems, with pluggable order, storage and robot-control strategies.
-- [WareMax](https://github.com/skelf-labs/waremax) - Deterministic Rust simulator of a robotic mobile fulfilment warehouse, with Gymnasium environments, heuristic dispatching baselines and an LLM-agent tool interface (maintained by the list authors).
+- [WareMax](https://github.com/governor-labs/waremax) - Deterministic Rust simulator of a robotic mobile fulfilment warehouse, with Gymnasium environments, heuristic dispatching baselines and an LLM-agent tool interface (maintained by the list authors).
 
 ## Reinforcement-learning environments
 
