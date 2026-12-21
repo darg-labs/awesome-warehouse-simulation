@@ -86,7 +86,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Disclosure
 
-Entries marked "(maintained by the list authors)" are maintained by Skelf Labs, which also maintains this list. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
+Entries marked "(maintained by the list authors)" are maintained by Darg Labs, which also maintains this list, or by its sibling lab Skelf Labs. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
 
 ## Contributing
 
