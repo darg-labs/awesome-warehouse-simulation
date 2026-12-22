@@ -38,6 +38,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 *Simulators of whole warehouses and fulfilment systems.*
 
 - [Isaac Sim](https://github.com/isaac-sim/IsaacSim) - Robotics simulator built on NVIDIA Omniverse, with physics, sensor simulation and warehouse scenes for testing mobile robots and manipulators.
+- [Open Industry Project](https://github.com/Open-Industry-Project/Open-Industry-Project-Godot) - Free, open-source 3D warehouse and manufacturing simulation framework built on the Godot engine for modelling conveyors, sensors and automated lines.
 - [RAWSim-O](https://github.com/merschformann/RAWSim-O) - Agent-based discrete-event simulation framework for Robotic Mobile Fulfillment Systems, with pluggable order, storage and robot-control strategies.
 - [WareMax](https://github.com/darg-labs/waremax) - Deterministic Rust simulator of a robotic mobile fulfilment warehouse, with Gymnasium environments, heuristic dispatching baselines and an LLM-agent tool interface (maintained by the list authors).
 
