@@ -4,7 +4,7 @@
 
 **A curated list of open source simulators, reinforcement-learning environments, path-finding solvers, optimisation tools, benchmarks and papers for studying warehouses, fulfilment robots and intralogistics.**
 
-[![Links](https://github.com/darg-labs/awesome-warehouse-simulation/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-warehouse-simulation/actions/workflows/links.yml)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Links](https://github.com/darg-labs/awesome-warehouse-simulation/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-warehouse-simulation/actions/workflows/links.yml)
 
 [Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-warehouse-simulation/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions)
 
